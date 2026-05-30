@@ -1,0 +1,241 @@
+{
+  "Records": [
+    {
+      "eventTime": "2024-01-15T09:12:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "RunInstances",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "203.0.113.10",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T09:45:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "203.0.113.10",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T10:30:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "203.0.113.10",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T14:22:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "203.0.113.10",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T11:00:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "198.51.100.5",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-console",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T11:30:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreatePolicy",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "198.51.100.5",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-console",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T15:00:00Z",
+      "eventSource": "cloudwatch.amazonaws.com",
+      "eventName": "GetMetricData",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "198.51.100.5",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-console",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T10:00:00Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "InvokeFunction",
+      "userIdentity": {"userName": "Dev_Carlos"},
+      "sourceIPAddress": "192.0.2.20",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T10:15:00Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "userIdentity": {"userName": "Dev_Carlos"},
+      "sourceIPAddress": "192.0.2.20",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-15T13:45:00Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "UpdateFunctionCode",
+      "userIdentity": {"userName": "Dev_Carlos"},
+      "sourceIPAddress": "192.0.2.20",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T02:17:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreatePolicy",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "45.33.32.156",
+      "awsRegion": "eu-west-1",
+      "userAgent": "python-boto3/1.26",
+      "errorCode": null,
+      "requestParameters": {"policyName": "AdminFullAccess"}
+    },
+    {
+      "eventTime": "2024-01-16T02:19:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "45.33.32.156",
+      "awsRegion": "eu-west-1",
+      "userAgent": "python-boto3/1.26",
+      "errorCode": null,
+      "requestParameters": {"policyArn": "arn:aws:iam::123456789:policy/AdminFullAccess"}
+    },
+    {
+      "eventTime": "2024-01-16T02:22:00Z",
+      "eventSource": "billing.amazonaws.com",
+      "eventName": "ViewBilling",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "45.33.32.156",
+      "awsRegion": "us-east-1",
+      "userAgent": "python-boto3/1.26",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T02:25:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "45.33.32.156",
+      "awsRegion": "us-east-1",
+      "userAgent": "python-boto3/1.26",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T02:28:00Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "DeleteTrail",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "45.33.32.156",
+      "awsRegion": "us-east-1",
+      "userAgent": "python-boto3/1.26",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T03:10:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateUser",
+      "userIdentity": {"userName": "Dev_Carlos"},
+      "sourceIPAddress": "185.220.101.30",
+      "awsRegion": "ap-northeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null,
+      "requestParameters": {"userName": "backdoor_svc"}
+    },
+    {
+      "eventTime": "2024-01-16T09:05:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "203.0.113.10",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "Mozilla/5.0",
+      "errorCode": null,
+      "responseElements": {"ConsoleLogin": "Success"}
+    },
+    {
+      "eventTime": "2024-01-16T09:10:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "RunInstances",
+      "userIdentity": {"userName": "Ahmed_Developer"},
+      "sourceIPAddress": "203.0.113.10",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T10:20:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "PutObject",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "198.51.100.5",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-console",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T11:00:00Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "InvokeFunction",
+      "userIdentity": {"userName": "Dev_Carlos"},
+      "sourceIPAddress": "192.0.2.20",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "aws-cli/2.0",
+      "errorCode": null
+    },
+    {
+      "eventTime": "2024-01-16T14:30:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "203.99.99.1",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "Mozilla/5.0",
+      "errorCode": "Failed",
+      "responseElements": {"ConsoleLogin": "Failure"}
+    },
+    {
+      "eventTime": "2024-01-16T14:31:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "203.99.99.1",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "Mozilla/5.0",
+      "errorCode": "Failed",
+      "responseElements": {"ConsoleLogin": "Failure"}
+    },
+    {
+      "eventTime": "2024-01-16T14:32:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "userIdentity": {"userName": "Sarah_Admin"},
+      "sourceIPAddress": "203.99.99.1",
+      "awsRegion": "ap-southeast-1",
+      "userAgent": "Mozilla/5.0",
+      "errorCode": "Failed",
+      "responseElements": {"ConsoleLogin": "Failure"}
+    }
+  ]
+}

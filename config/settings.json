@@ -1,0 +1,52 @@
+{
+  "app_name": "Cloud Insider Threat Digital Twin",
+  "version": "1.0.0",
+  "mode": "mock",
+
+  "aws": {
+    "region": "ap-southeast-1",
+    "cloudtrail_log_bucket": "my-cloudtrail-logs",
+    "profile_name": "default"
+  },
+
+  "paths": {
+    "sample_logs": "data/sample_logs/cloudtrail_logs.json",
+    "profiles_db": "data/profiles/profiles.db",
+    "reports_output": "reports/output/"
+  },
+
+  "risk_scoring": {
+    "thresholds": {
+      "LOW": 20,
+      "MEDIUM": 40,
+      "HIGH": 65,
+      "CRITICAL": 85
+    },
+    "weights": {
+      "unusual_login_hour": 20,
+      "new_service_access": 25,
+      "iam_modification": 40,
+      "privilege_escalation": 50,
+      "multiple_failed_logins": 15,
+      "unusual_region": 30,
+      "log_deletion": 45,
+      "billing_access": 35,
+      "new_key_creation": 25,
+      "backdoor_user_creation": 60
+    }
+  },
+
+  "behavioral_baseline": {
+    "normal_hours_start": 8,
+    "normal_hours_end": 18,
+    "learning_period_days": 30,
+    "anomaly_sensitivity": 0.85
+  },
+
+  "alerts": {
+    "enable_sns": false,
+    "sns_topic_arn": "arn:aws:sns:ap-southeast-1:123456789012:SecurityAlerts",
+    "enable_console_alerts": true,
+    "enable_json_alerts": true
+  }
+}

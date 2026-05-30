@@ -1,0 +1,87 @@
+{
+  "Ahmed_Developer": {
+    "username": "Ahmed_Developer",
+    "role": "Developer",
+    "privilege_level": "standard",
+    "normal_hours_start": 2,
+    "normal_hours_end": 18,
+    "home_region": "ap-southeast-1",
+    "expected_services": [
+      "ec2.amazonaws.com",
+      "iam.amazonaws.com",
+      "s3.amazonaws.com",
+      "billing.amazonaws.com",
+      "cloudtrail.amazonaws.com"
+    ],
+    "expected_actions": [
+      "RunInstances",
+      "ListBuckets",
+      "GetObject",
+      "DescribeInstances",
+      "CreatePolicy",
+      "AttachUserPolicy",
+      "ViewBilling",
+      "CreateAccessKey",
+      "DeleteTrail",
+      "ConsoleLogin"
+    ],
+    "top_ips": [
+      "203.0.113.10",
+      "45.33.32.156"
+    ],
+    "event_count": 11,
+    "last_updated": "2026-05-21T08:17:43.178770"
+  },
+  "Sarah_Admin": {
+    "username": "Sarah_Admin",
+    "role": "Cloud Admin",
+    "privilege_level": "admin",
+    "normal_hours_start": 8,
+    "normal_hours_end": 19,
+    "home_region": "ap-southeast-1",
+    "expected_services": [
+      "signin.amazonaws.com",
+      "iam.amazonaws.com",
+      "cloudwatch.amazonaws.com",
+      "s3.amazonaws.com"
+    ],
+    "expected_actions": [
+      "ConsoleLogin",
+      "ListUsers",
+      "CreatePolicy",
+      "GetMetricData",
+      "PutObject"
+    ],
+    "top_ips": [
+      "198.51.100.5",
+      "203.99.99.1"
+    ],
+    "event_count": 7,
+    "last_updated": "2026-05-21T08:17:43.182182"
+  },
+  "Dev_Carlos": {
+    "username": "Dev_Carlos",
+    "role": "Backend Developer",
+    "privilege_level": "standard",
+    "normal_hours_start": 3,
+    "normal_hours_end": 18,
+    "home_region": "ap-southeast-1",
+    "expected_services": [
+      "lambda.amazonaws.com",
+      "dynamodb.amazonaws.com",
+      "iam.amazonaws.com"
+    ],
+    "expected_actions": [
+      "InvokeFunction",
+      "GetItem",
+      "UpdateFunctionCode",
+      "CreateUser"
+    ],
+    "top_ips": [
+      "192.0.2.20",
+      "185.220.101.30"
+    ],
+    "event_count": 5,
+    "last_updated": "2026-05-21T08:17:43.185375"
+  }
+}

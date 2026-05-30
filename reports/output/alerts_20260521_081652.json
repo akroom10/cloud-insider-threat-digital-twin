@@ -1,0 +1,117 @@
+[
+  {
+    "alert_id": "ALERT-20260521081652-Ahmed_Developer",
+    "timestamp": "2026-05-21T08:16:52.976725",
+    "threat_level": "CRITICAL",
+    "username": "Ahmed_Developer",
+    "composite_score": 91,
+    "anomaly_count": 6,
+    "reasons": [
+      "unusual_region",
+      "iam_modification",
+      "privilege_escalation",
+      "new_service_access",
+      "billing_access",
+      "new_key_creation",
+      "log_deletion"
+    ],
+    "flagged_events": [
+      {
+        "event_time": "2024-01-16T02:17:00Z",
+        "event_name": "CreatePolicy",
+        "event_source": "iam.amazonaws.com",
+        "risk_score": 100,
+        "threat_level": "CRITICAL",
+        "deviations": [
+          "iam_modification",
+          "privilege_escalation",
+          "unusual_region"
+        ]
+      },
+      {
+        "event_time": "2024-01-16T02:19:00Z",
+        "event_name": "AttachUserPolicy",
+        "event_source": "iam.amazonaws.com",
+        "risk_score": 100,
+        "threat_level": "CRITICAL",
+        "deviations": [
+          "iam_modification",
+          "privilege_escalation",
+          "unusual_region"
+        ]
+      },
+      {
+        "event_time": "2024-01-16T02:28:00Z",
+        "event_name": "DeleteTrail",
+        "event_source": "cloudtrail.amazonaws.com",
+        "risk_score": 75,
+        "threat_level": "HIGH",
+        "deviations": [
+          "unusual_region",
+          "log_deletion"
+        ]
+      },
+      {
+        "event_time": "2024-01-16T02:22:00Z",
+        "event_name": "ViewBilling",
+        "event_source": "billing.amazonaws.com",
+        "risk_score": 65,
+        "threat_level": "HIGH",
+        "deviations": [
+          "unusual_region",
+          "billing_access"
+        ]
+      },
+      {
+        "event_time": "2024-01-16T02:25:00Z",
+        "event_name": "CreateAccessKey",
+        "event_source": "iam.amazonaws.com",
+        "risk_score": 55,
+        "threat_level": "MEDIUM",
+        "deviations": [
+          "unusual_region",
+          "new_key_creation"
+        ]
+      }
+    ],
+    "recommended_actions": [
+      "Immediately review and revoke elevated IAM permissions",
+      "Audit all recent policy changes via IAM Access Analyzer",
+      "Restore CloudTrail and enable log file integrity validation",
+      "Check S3 object deletion logs for further evidence",
+      "Verify billing alerts are active; check for unexpected spend",
+      "Disable newly created access keys pending investigation",
+      "Enable GuardDuty anomaly detection for cross-region activity"
+    ]
+  },
+  {
+    "alert_id": "ALERT-20260521081652-Dev_Carlos",
+    "timestamp": "2026-05-21T08:16:52.978162",
+    "threat_level": "CRITICAL",
+    "username": "Dev_Carlos",
+    "composite_score": 90,
+    "anomaly_count": 1,
+    "reasons": [
+      "unusual_region",
+      "backdoor_user_creation"
+    ],
+    "flagged_events": [
+      {
+        "event_time": "2024-01-16T03:10:00Z",
+        "event_name": "CreateUser",
+        "event_source": "iam.amazonaws.com",
+        "risk_score": 90,
+        "threat_level": "CRITICAL",
+        "deviations": [
+          "unusual_region",
+          "backdoor_user_creation"
+        ]
+      }
+    ],
+    "recommended_actions": [
+      "Immediately disable and delete suspicious IAM users",
+      "Run credential report to map all active users and keys",
+      "Enable GuardDuty anomaly detection for cross-region activity"
+    ]
+  }
+]
